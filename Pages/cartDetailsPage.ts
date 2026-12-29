@@ -67,6 +67,7 @@ export class CartDetailsPage
        
 
         await this.purchaseBtn.click();
+
         
     }
 

@@ -1,7 +1,7 @@
 import test, { expect } from "@playwright/test";
 import { LoginPage } from "../Pages/loginPage";
 import data from "../utilities/userCredentials.json"
-import { cartPage } from "../Pages/cartPage";
+import { productDetailsPage } from "../Pages/productDetailsPage";
 
 /*
 Class
