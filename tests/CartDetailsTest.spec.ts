@@ -2,7 +2,7 @@ import test, { expect } from "@playwright/test";
 import { LoginPage } from "../Pages/loginPage";
 import data from "../utilities/userCredentials.json"
 import { productDetailsPage } from "../Pages/productDetailsPage";
-import { CartDetailsPage } from "../Pages/CartDetailsPage";
+import { cartDetailsPage } from "../Pages/cartDetailsPage";
 
 test.beforeEach("precondition", async({page})=>
 {
@@ -17,7 +17,7 @@ await LPobje.doLogin(data.users[0].username,data.users[0].password);
 const cartObj=new productDetailsPage(page);
 await cartObj.addToCart();
 
-const cartDetailsObj=new CartDetailsPage(page)
+const cartDetailsObj=new cartDetailsPage(page)
 await cartDetailsObj.deleteItem();
 await expect(cartDetailsObj.allAddedProduct).toHaveCount(0);
 

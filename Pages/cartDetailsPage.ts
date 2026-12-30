@@ -1,6 +1,6 @@
 import { expect, Locator, LocatorScreenshotOptions } from "@playwright/test";
 
-export class CartDetailsPage
+export class cartDetailsPage
 {
 
      page:Page;
