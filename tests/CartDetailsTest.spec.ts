@@ -39,7 +39,7 @@ page.on('dialog', async doThis=>
 const cartObj=new productDetailsPage(page);
 await cartObj.addToCart();
 
-const cartDetailsObj=new CartDetailsPage(page);
+const cartDetailsObj=new cartDetailsPage(page);
 
 await cartDetailsObj.placeOrder(data.placeOrderInfo.name,
         data.placeOrderInfo.country,
